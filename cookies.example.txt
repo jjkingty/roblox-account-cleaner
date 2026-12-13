@@ -1,0 +1,6 @@
+# Copy this file to `cookies.txt` and paste one .ROBLOSECURITY cookie per line.
+# NEVER commit `cookies.txt` or share your .ROBLOSECURITY token with anyone.
+#
+# Example (one token per line, with or without labels):
+# _|WARNING:-DO-NOT-SHARE-THIS.--Sharing-this-will-allow-someone-to-log-in-as-you_...
+# alt: _|WARNING:-DO-NOT-SHARE-THIS.--Sharing-this-will-allow-someone-to-log-in-as-you_...
